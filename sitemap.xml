@@ -1,15 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://lorong.ai/</loc>
-  </url>
-  <url>
-    <loc>https://lorong.ai/events.html</loc>
-  </url>
-  <url>
-    <loc>https://lorong.ai/resources.html</loc>
-  </url>
-  <url>
-    <loc>https://lorong.ai/about.html</loc>
-  </url>
-</urlset> 
+  <url><loc>https://lorong.ai/</loc><lastmod>2026-11-10</lastmod></url>
+  <url><loc>https://lorong.ai/members.html</loc><lastmod>2026-11-10</lastmod></url>
+  <url><loc>https://lorong.ai/happenings.html</loc><lastmod>2026-11-10</lastmod></url>
+  <url><loc>https://lorong.ai/resources.html</loc><lastmod>2026-11-10</lastmod></url>
+</urlset>

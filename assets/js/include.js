@@ -116,19 +116,7 @@ const headerHTML = `
 
   @media (max-width: 1199px) {
     .floating-header {
-      gap: 0.5rem; /* Reduce gap on medium screens */
-    }
-    /* Logo on the left; Join us! and the menu button together on the right */
-    .floating-header .logo-container {
-      order: 1;
-      margin-right: 1.5rem;
-    }
-    .floating-header .header-cta {
-      order: 2;
-      margin-left: auto;
-    }
-    .floating-header .floating-navmenu {
-      order: 3;
+      gap: 1.5rem; /* Reduce gap on medium screens */
     }
     .floating-header .floating-navmenu ul {
       display: none;
@@ -168,7 +156,7 @@ const headerHTML = `
       width: 100%;
       max-width: 100%;
       padding: 0.5rem 1rem;
-      justify-content: flex-start;
+      justify-content: space-between;
       gap: 0.5rem;
       border-radius: 0;
     }
@@ -227,7 +215,7 @@ const headerHTML = `
       </nav>
       
       <div class="header-cta">
-          <a class="btn-getstarted" href="https://go.gov.sg/lai-interestform">Join us!</a>
+          <a class="btn-getstarted" href="https://form.gov.sg/670cf4d58f92af4544f2721f">Join us!</a>
       </div>
   </header>
 </div>`;

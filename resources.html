@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en-GB" class="no-js">
 <head>
-  <!-- Google Analytics -->
+  <!-- Google Analytics (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-LKRQ8W4D9R"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -14,1266 +13,288 @@
     });
   </script>
   <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-TGRVTMZC');</script>
-<!-- End Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-TGRVTMZC');</script>
+  <!-- End Google Tag Manager -->
+
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>AI Resources and Session Recaps | Lorong AI</title>
-  <meta name="description" content="Browse infographic recaps from past Lorong AI sessions on agents, evals, healthcare, robotics and more. Search by topic to find what you need.">
-  <meta property="og:title" content="AI Resources and Session Recaps | Lorong AI">
-  <meta property="og:description" content="Browse infographic recaps from past Lorong AI sessions on agents, evals, healthcare, robotics and more. Search by topic to find what you need.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Talk Recaps, Paper Club, Grants and Support in Singapore | Lorong AI</title>
+  <meta name="description" content="Recaps of AI talks and Paper Club research discussions at Lorong AI, plus direct links to Singapore's AI grants, compute, testing tools and hiring support for companies, startups and researchers.">
+  <link rel="canonical" href="https://lorong.ai/resources.html">
+  <meta property="og:title" content="AI Talk Recaps, Paper Club, Grants and Support in Singapore | Lorong AI">
+  <meta property="og:description" content="Recaps of AI talks and Paper Club research discussions at Lorong AI, plus direct links to Singapore's AI grants, compute, testing tools and hiring support for companies, startups and researchers.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lorong.ai/resources.html">
-  <meta property="og:image" content="https://lorong.ai/assets/img/hero-carousel/lai-header-op2.png">
+  <meta property="og:image" content="https://lorong.ai/assets/img/web/home-hero.webp">
   <meta property="og:site_name" content="Lorong AI">
+  <meta property="og:locale" content="en_SG">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="keywords" content="AI resources, Singapore, AI tools, research papers, learning materials, Lorong AI, artificial intelligence">
-  <link rel="canonical" href="https://lorong.ai/resources.html">
-
-  <!-- Favicon -->
-  <link href="assets/img/favicon-32x32.png?v=2" rel="icon">
-  <link href="assets/img/favicon-32x32.png?v=2" rel="apple-touch-icon">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-
-  <style>
-    /* ============================================ */
-    /* GLOBAL VARIABLES & SHARED STYLES             */
-    /* ============================================ */
-    :root {
-      --primary-green: #139B48;
-      --primary-yellow: #FFD100;
-      --text-dark: #1a1a1a;
-      --text-medium: #4a4a4a;
-      --text-light: #666666;
-      --bg-light: #f8f9fa;
-    }
-
-    body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-      overflow-x: hidden;
-      background-color: var(--bg-light);
-    }
-
-    /* CUSTOM MOVEMENT & SCROLL ANIMATIONS */
-    .scroll-reveal {
-      opacity: 0;
-      transform: translateY(40px) scale(0.98);
-      transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
-      will-change: opacity, transform;
-    }
-
-    .scroll-reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0) scale(1);
-    }
-
-    .delay-1 { transition-delay: 0.1s; }
-    .delay-2 { transition-delay: 0.2s; }
-    .delay-3 { transition-delay: 0.3s; }
-
-    /* FLUID SCROLL HEADERS */
-    .fluid-header-container {
-      position: relative;
-      width: 100%;
-    }
-
-    .fluid-header-inner {
-      will-change: transform, opacity;
-      opacity: 0;
-      transform: translateY(60px) scale(0.85);
-    }
-
-    .section-header-center {
-      text-align: center;
-      margin-bottom: 5rem;
-      z-index: 10;
-    }
-
-    .section-header-center h2 {
-      font-size: clamp(2.2rem, 4vw, 3rem);
-      font-weight: 700;
-      color: var(--text-dark);
-      letter-spacing: -0.02em;
-      margin-bottom: 0.5rem;
-    }
-
-    /* ODOMETER FLIP EFFECT FOR HEADERS */
-    .flip-wrapper {
-      display: inline-block;
-      overflow: hidden;
-      vertical-align: bottom;
-      padding: 0.1em;
-      margin: -0.1em;
-    }
-
-    .flip-word {
-      display: inline-block;
-      opacity: 0;
-      transform: translateY(110%) rotateX(-45deg);
-      transform-origin: 50% 50%;
-      will-change: transform, opacity;
-    }
-
-    .is-visible .flip-word,
-    .fluid-header-inner.is-revealed .flip-word {
-      animation: odometerRoll 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-    }
-
-    .flip-word-1 { animation-delay: 0.0s; }
-    .flip-word-2 { animation-delay: 0.15s; }
-    .flip-word-3 { animation-delay: 0.3s; }
-    .flip-word-4 { animation-delay: 0.45s; }
-
-    @keyframes odometerRoll {
-      0% {
-        transform: translateY(110%) rotateX(-60deg);
-        opacity: 0;
-      }
-      100% {
-        transform: translateY(0) rotateX(0deg);
-        opacity: 1;
-      }
-    }
-
-    /* ============================================ */
-    /* HERO SECTION                                 */
-    /* ============================================ */
-    .hero-new {
-      min-height: 90vh;
-      background:
-        linear-gradient(90deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0.98) 40%, rgba(255,255,255,0.78) 58%, rgba(255,255,255,0) 83%),
-        url('assets/img/hero-carousel/Resources.png') right center no-repeat;
-      background-size: cover;
-      background-position: center right;
-      background-color: #ffffff;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: flex-start;
-      text-align: left;
-      padding: 11rem 5% 6rem;
-      color: var(--text-dark);
-      position: relative;
-    }
-
-    .hero-image {
-      display: none !important;
-    }
-
-    .hero-content {
-      max-width: 520px;
-      position: relative;
-      z-index: 1;
-      will-change: transform;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-    }
-
-    .hero-new h1 {
-      font-size: clamp(2.5rem, 4.5vw, 4rem);
-      font-weight: 700;
-      margin-bottom: 1.5rem;
-      line-height: 1.1;
-      color: var(--text-dark);
-      letter-spacing: -0.03em;
-      text-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
-    }
-
-    .street-sign-divider {
-      width: 100px;
-      height: 3px;
-      background: linear-gradient(90deg, var(--primary-green) 0%, var(--primary-yellow) 100%);
-      margin: 1.5rem 0 2.5rem;
-      position: relative;
-      border-radius: 3px;
-    }
-
-    /* ============================================ */
-    /* RESOURCES SECTION                            */
-    /* ============================================ */
-    .resources-section {
-      padding: 6rem 5% 7rem;
-      background: var(--bg-light);
-    }
-
-    .resource-block {
-      margin-bottom: 6rem;
-      max-width: 1300px;
-      margin-left: auto;
-      margin-right: auto;
-      text-align: center;
-    }
-
-    .column-subheader {
-      font-size: 1.75rem;
-      font-weight: 800;
-      color: var(--text-dark);
-      margin-bottom: 1rem;
-      display: block;
-      letter-spacing: -0.02em;
-    }
-
-    .resource-desc {
-      font-size: 1.15rem;
-      color: var(--text-medium);
-      max-width: 700px;
-      margin: 0 auto 2rem auto;
-      line-height: 1.6;
-    }
-
-    /* ============================================ */
-    /* TOOLBAR: FILTER BUTTON + RESULT COUNT        */
-    /* ============================================ */
-    .infographics-toolbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      max-width: 1300px;
-      margin: 0 auto 1.5rem auto;
-      padding: 0 0 1.2rem 0;
-      border-bottom: 1px solid rgba(0,0,0,0.08);
-      text-align: left;
-      position: relative;
-      gap: 1rem;
-    }
-
-    .toolbar-left {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.8rem;
-      flex-wrap: wrap;
-    }
-
-    .filter-toggle-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.7rem;
-      background: none;
-      border: none;
-      font-family: inherit;
-      font-weight: 700;
-      font-size: 0.95rem;
-      letter-spacing: 0.04em;
-      color: var(--text-dark);
-      cursor: pointer;
-      padding: 0.4rem 0.2rem;
-    }
-
-    .filter-toggle-btn svg {
-      width: 20px;
-      height: 20px;
-      stroke: var(--text-dark);
-    }
-
-    .filter-toggle-btn .filter-count {
-      background: var(--primary-green);
-      color: #fff;
-      font-size: 0.72rem;
-      font-weight: 700;
-      border-radius: 999px;
-      padding: 0.1rem 0.5rem;
-      display: none;
-    }
-
-    .filter-toggle-btn.has-active .filter-count {
-      display: inline-block;
-    }
-
-    .resource-search-wrap {
-      display: inline-flex;
-      align-items: center;
-      min-width: min(280px, 40vw);
-      background: #ffffff;
-      border: 1px solid rgba(0,0,0,0.12);
-      border-radius: 999px;
-      padding: 0.38rem 0.86rem;
-      box-shadow: inset 0 1px 2px rgba(0,0,0,0.04);
-    }
-
-    .resource-search-wrap svg {
-      width: 17px;
-      height: 17px;
-      color: var(--text-light);
-      flex: none;
-    }
-
-    .resource-search-wrap input {
-      width: 100%;
-      border: none;
-      outline: none;
-      background: transparent;
-      font-family: inherit;
-      font-size: 0.88rem;
-      color: var(--text-dark);
-      padding-left: 0.55rem;
-    }
-
-    .resource-search-wrap input::placeholder {
-      color: var(--text-light);
-    }
-
-    .results-count {
-      font-size: 0.9rem;
-      color: var(--text-light);
-    }
-
-    /* ============================================ */
-    /* FILTER DROPDOWN PANEL                        */
-    /* ============================================ */
-    .filter-panel {
-      max-width: 1300px;
-      margin: 0 auto;
-      background: #ffffff;
-      border: 1px solid rgba(0,0,0,0.08);
-      border-radius: 12px;
-      box-shadow: 0 16px 40px rgba(0,0,0,0.08);
-      padding: 0 1.8rem;
-      max-height: 0;
-      overflow: hidden;
-      opacity: 0;
-      transition: max-height 0.35s ease, opacity 0.3s ease, padding 0.35s ease, margin 0.35s ease;
-      text-align: left;
-    }
-
-    .filter-panel.is-open {
-      max-height: 900px;
-      opacity: 1;
-      padding: 1.8rem;
-      margin: 0 auto 2.5rem auto;
-    }
-
-    .filter-panel-group {
-      margin-bottom: 1.4rem;
-    }
-
-    .filter-panel-group:last-of-type {
-      margin-bottom: 0.5rem;
-    }
-
-    .filter-panel-label {
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--text-light);
-      display: block;
-      margin-bottom: 0.8rem;
-    }
-
-    .filter-chip-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-    }
-
-    .filter-chip {
-      font-family: inherit;
-      font-weight: 600;
-      font-size: 0.88rem;
-      color: var(--text-medium);
-      background: var(--bg-light);
-      border: 2px solid transparent;
-      border-radius: 999px;
-      padding: 0.45rem 1.1rem;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .filter-chip:hover {
-      border-color: var(--primary-green);
-      color: var(--primary-green);
-    }
-
-    .filter-chip.active {
-      background: var(--primary-green);
-      color: #ffffff;
-    }
-
-    .filter-panel-footer {
-      display: flex;
-      justify-content: flex-end;
-      gap: 1rem;
-      padding-top: 1.2rem;
-      border-top: 1px solid rgba(0,0,0,0.06);
-    }
-
-    .filter-clear-btn {
-      background: none;
-      border: none;
-      font-family: inherit;
-      font-weight: 700;
-      font-size: 0.9rem;
-      color: var(--text-light);
-      cursor: pointer;
-      text-decoration: underline;
-    }
-
-    .filter-clear-btn:hover {
-      color: var(--text-dark);
-    }
-
-    /* ============================================ */
-    /* GRID, COLLAPSE WRAPPER & FADE EFFECT         */
-    /* ============================================ */
-    .grid-wrapper {
-      position: relative;
-      max-height: 850px; /* Shows approx 2 rows depending on screen width */
-      overflow: hidden;
-      transition: max-height 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .grid-blur-overlay {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      height: 250px;
-      /* Removed backdrop-filter to prevent the venom shadow artifact */
-      /* Made the gradient slightly sharper and opaque to handle the visual fade */
-      background: linear-gradient(to bottom, rgba(248, 249, 250, 0) 0%, rgba(248, 249, 250, 0.95) 40%, rgba(248, 249, 250, 1) 100%);
-      pointer-events: none;
-      transition: opacity 0.5s ease;
-      z-index: 2;
-    }
-
-    .infographics-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 1.8rem 1.6rem;
-      max-width: 1300px;
-      margin: 0 auto;
-      text-align: left;
-    }
-
-    .infographic-card {
-      background: #ffffff;
-      border-radius: 12px;
-      overflow: hidden;
-      border: 1px solid rgba(0,0,0,0.06);
-      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease, opacity 0.3s ease;
-      display: flex;
-      flex-direction: column;
-      cursor: pointer;
-    }
-
-    .infographic-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 16px 32px rgba(0,0,0,0.1);
-    }
-
-    .infographic-card.is-hidden {
-      display: none;
-    }
-
-    .infographic-card-media {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      background: #eeeeee;
-      overflow: hidden;
-    }
-
-    .infographic-card-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.5s ease;
-    }
-
-    .infographic-card:hover .infographic-card-media img {
-      transform: scale(1.04);
-    }
-
-    .infographic-card-body {
-      padding: 1rem 1.1rem 1.2rem;
-    }
-
-    .infographic-title {
-      display: block;
-      font-weight: 700;
-      color: var(--text-dark);
-      font-size: 0.98rem;
-      line-height: 1.4;
-      margin-bottom: 0.7rem;
-    }
-
-    .infographic-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-    }
-
-    .tag-pill {
-      font-size: 0.74rem;
-      font-weight: 600;
-      color: var(--primary-green);
-      background: rgba(19, 155, 72, 0.1);
-      border-radius: 999px;
-      padding: 0.22rem 0.65rem;
-    }
-
-    .no-results-msg {
-      text-align: center;
-      color: var(--text-light);
-      font-size: 1.05rem;
-      padding: 3rem 0;
-      grid-column: 1 / -1;
-      display: none;
-    }
-
-    .no-results-msg.is-visible {
-      display: block;
-    }
-
-    /* ============================================ */
-    /* VIEW MORE MINIMALIST BUTTON STYLING          */
-    /* ============================================ */
-    .view-more-container {
-      text-align: center;
-      margin-top: 1.5rem;
-    }
-
-    .view-more-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: none;
-      border: none;
-      font-family: inherit;
-      font-weight: 700;
-      font-size: 0.95rem;
-      letter-spacing: 0.04em;
-      color: var(--text-dark);
-      cursor: pointer;
-      padding: 0.4rem 0.2rem;
-      transition: color 0.2s ease;
-    }
-
-    .view-more-btn:hover {
-      color: var(--primary-green);
-    }
-
-    .view-more-btn svg {
-      width: 20px;
-      height: 20px;
-      stroke: var(--text-dark);
-      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), stroke 0.2s ease;
-    }
-
-    .view-more-btn:hover svg {
-      stroke: var(--primary-green);
-    }
-
-    .view-more-btn.is-active svg {
-      transform: rotate(180deg);
-    }
-
-    /* ============================================ */
-    /* LIGHTBOX                                     */
-    /* ============================================ */
-    .lightbox-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(10, 10, 10, 0.92);
-      z-index: 2000;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 2rem;
-    }
-
-    .lightbox-overlay.is-open {
-      display: flex;
-    }
-
-    .lightbox-content {
-      position: relative;
-      max-width: 90vw;
-      max-height: 90vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .lightbox-content img {
-      max-width: 90vw;
-      max-height: 78vh;
-      object-fit: contain;
-      border-radius: 6px;
-      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
-    }
-
-    .lightbox-caption {
-      color: #fff;
-      text-align: center;
-      margin-top: 1rem;
-      font-weight: 700;
-      font-size: 1rem;
-      max-width: 700px;
-    }
-
-    .lightbox-close {
-      position: absolute;
-      top: -3rem;
-      right: -0.5rem;
-      background: none;
-      border: none;
-      color: #fff;
-      font-size: 2.2rem;
-      line-height: 1;
-      cursor: pointer;
-      padding: 0.3rem;
-    }
-
-    .lightbox-nav {
-      position: fixed;
-      top: 50%;
-      transform: translateY(-50%);
-      background: rgba(255,255,255,0.12);
-      border: none;
-      color: #fff;
-      width: 48px;
-      height: 48px;
-      border-radius: 50%;
-      font-size: 1.4rem;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: background 0.2s ease;
-    }
-
-    .lightbox-nav:hover {
-      background: rgba(255,255,255,0.25);
-    }
-
-    .lightbox-prev { left: 2rem; }
-    .lightbox-next { right: 2rem; }
-
-    /* ============================================ */
-    /* HERO DESIGN                            */
-    /* ============================================ */
-    @media (max-width: 991px) {
-      .hero-new {
-        background:
-          linear-gradient(180deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0.85) 52%, rgba(255,255,255,0) 100%),
-          url('assets/img/hero-carousel/Resources.png') center center no-repeat;
-        background-size: cover;
-        background-position: center center;
-      }
-      .hero-content { max-width: 100%; }
-    }
-
-    @media (max-width: 768px) {
-      .hero-new {
-        min-height: 68vh;
-        background:
-          linear-gradient(180deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0.8) 55%, rgba(255,255,255,0) 100%),
-          url('assets/img/hero-carousel/Resources.png') center center no-repeat;
-        background-size: cover;
-        background-position: center center;
-        align-items: center;
-        text-align: center;
-        padding: 5.75rem 0 3.5rem;
-      }
-      .hero-content {
-        padding: 0 5%;
-        align-items: center;
-      }
-      .hero-new h1 {
-        font-size: clamp(2rem, 9vw, 3rem);
-        line-height: 1.08;
-        margin-bottom: 1rem;
-      }
-      .street-sign-divider {
-        margin-left: auto;
-        margin-right: auto;
-        margin-bottom: 1.5rem;
-      }
-      .resources-section {
-        padding: 5rem 5%;
-      }
-      .resource-block {
-        margin-bottom: 4rem;
-      }
-      .infographics-grid {
-        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-        gap: 1.2rem;
-      }
-      .lightbox-nav {
-        width: 40px;
-        height: 40px;
-      }
-      .lightbox-prev { left: 0.5rem; }
-      .lightbox-next { right: 0.5rem; }
-      .lightbox-close {
-        top: -2.6rem;
-        right: 0;
-      }
-    }
-  </style>
+  <meta name="twitter:site" content="@Lorong_AI">
+  <meta name="twitter:title" content="AI Talk Recaps, Paper Club, Grants and Support in Singapore | Lorong AI">
+  <meta name="twitter:description" content="Recaps of AI talks and Paper Club research discussions at Lorong AI, plus direct links to Singapore's AI grants, compute, testing tools and hiring support for companies, startups and researchers.">
+  <meta name="twitter:image" content="https://lorong.ai/assets/img/web/home-hero.webp">
+  <meta name="theme-color" content="#139B48">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://lorong.ai/" },
+      { "@type": "ListItem", "position": 2, "name": "Resources", "item": "https://lorong.ai/resources.html" }
+    ]
+  }
+  </script>
+  <link rel="icon" href="assets/img/favicon-32x32.png?v=2">
+  <link rel="apple-touch-icon" href="assets/img/favicon-32x32.png?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/lorong.css?v=40">
 </head>
-
-<body class="resources-page">
+<body data-accent="green">
   <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TGRVTMZC"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TGRVTMZC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-  <div id="header-placeholder"></div>
+  <div id="site-header"></div>
 
-  <main class="main">
+  <main id="main">
 
-    <!-- ============================================ -->
-    <!-- HERO SECTION                                 -->
-    <!-- ============================================ -->
-    <section class="hero-new">
-      <div class="hero-image">
-        <img src="assets/img/hero-carousel/Resources.png" alt="Lorong AI Resources from Past Events">
-      </div>
-      <div class="hero-content scroll-reveal">
-        <h1>Purposefully chosen essentials</h1>
-        <div class="street-sign-divider scroll-reveal delay-1"></div>
+    <!-- HERO -->
+    <section class="hero hero--text-only">
+      <div class="wrap">
+        <div class="reveal">
+          <h1 class="display">Missed it? <span class="mark">It's all here.</span></h1>
+          <p class="lead">Insights from our events, paired with official AI grant, compute scheme, and talent programme in Singapore</p>
+        </div>
+        <nav class="res-tabs res-tabs--2 reveal" aria-label="Sections of the Resources page">
+          <a class="res-tab" href="#library" data-tab="library"><span class="res-tab-text"><strong>Event recaps</strong><span>Session takeaways and Paper Club papers</span></span><span class="res-tab-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+          <a class="res-tab" href="#support" data-tab="support"><span class="res-tab-text"><strong>Grants and support</strong><span>27 official schemes, sorted by need</span></span><span class="res-tab-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        </nav>
       </div>
     </section>
 
-    <!-- ============================================ -->
-    <!-- RESOURCES SECTION                            -->
-    <!-- ============================================ -->
-    <section id="resources-main" class="resources-section">
-      <div class="container">
-
-        <!-- Fluid Header -->
-        <div class="section-header-center fluid-header-container">
-          <div class="fluid-header-inner text-center">
-            <h2 class="scroll-reveal" style="opacity: 1; transform: none; transition: none;">
-              <span class="flip-wrapper"><span class="flip-word flip-word-1">Community</span></span>
-              <span class="flip-wrapper"><span class="flip-word flip-word-2">Resources</span></span>
-            </h2>
-          </div>
+    <!-- EVENT RECAPS: talk recaps and Paper Club papers in one grid, one topic filter, newest first -->
+    <section class="section section--white res-panel" id="library">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2 class="display">Learn from every session</h2>
+          <p class="lead">Explore key insights, research discussions, and practical takeaways from Lorong's community sessions. Browse by topic or find a speaker you're interested in.</p>
         </div>
-
-        <!-- Infographics: Shop-Style Filterable Card System -->
-        <div class="resource-block scroll-reveal delay-1">
-          <h3 class="column-subheader">Lorong AI Infographics</h3>
-          <p class="resource-desc" style="font-size: 1.3rem;">Browse recaps from past Lorong AI sessions.</p>
-
-          <div class="infographics-toolbar">
-            <div class="toolbar-left">
-              <button type="button" class="filter-toggle-btn" id="filter-toggle-btn">
-                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="14" y2="6"></line><circle cx="17" cy="6" r="2.2"></circle><line x1="10" y1="12" x2="20" y2="12"></line><circle cx="7" cy="12" r="2.2"></circle><line x1="4" y1="18" x2="14" y2="18"></line><circle cx="17" cy="18" r="2.2"></circle></svg>
-                FILTER
-                <span class="filter-count" id="filter-count">0</span>
-              </button>
-
-              <label class="resource-search-wrap" for="resource-search-input">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="11" cy="11" r="7"></circle>
-                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                </svg>
-                <input type="search" id="resource-search-input" aria-label="Search infographics" placeholder="Search by keyword">
-              </label>
-            </div>
-            <span class="results-count" id="results-count"></span>
-          </div>
-
-          <div class="filter-panel" id="filter-panel">
-            <div class="filter-panel-group">
-              <span class="filter-panel-label">Topic</span>
-              <div class="filter-chip-row" id="tag-chip-row"></div>
-            </div>
-            <div class="filter-panel-footer">
-              <button type="button" class="filter-clear-btn" id="filter-clear-btn">Clear all</button>
-            </div>
-          </div>
-
-          <div class="grid-wrapper" id="grid-wrapper">
-            <div class="infographics-grid" id="infographics-grid"></div>
-            <div class="grid-blur-overlay" id="grid-blur-overlay"></div>
-          </div>
-
-          <p class="no-results-msg" id="no-results-msg">No infographics match the selected filters.</p>
-
-          <!-- View More Button Container -->
-          <div class="view-more-container mt-4" style="display: none;" id="view-more-wrapper">
-            <button id="view-more-btn" class="view-more-btn">
-              VIEW MORE
-              <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </button>
-          </div>
-
+        <div class="filters reveal">
+          <label class="select">
+            <span class="sr-only">Show</span>
+            <select id="theme">
+              <option value="all">All recaps</option>
+              <optgroup label="Format">
+                <option value="fmt:talk">Infographics</option>
+                <option value="fmt:paper">Research papers</option>
+              </optgroup>
+              <optgroup label="Topic" id="topic-group"></optgroup>
+            </select>
+          </label>
+          <label class="search" for="q"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span class="sr-only">Search recaps and papers</span>
+            <input id="q" type="search" placeholder="Search by topic, speaker or paper">
+          </label>
         </div>
-
+        <p class="results-count" id="results" aria-live="polite"></p>
+        <div class="infographic-grid" id="grid"></div>
+        <div class="paper-empty" id="empty" hidden>
+          <p id="empty-text">Nothing matches that search. Try a broader word, or choose "All recaps".</p>
+                  </div>
+        <div class="more-row"><button class="btn btn--outline" type="button" id="more">Show more</button></div>
       </div>
     </section>
 
+    <!-- GRANTS AND SUPPORT (was "Toolkit") -->
+    <section class="section section--white res-panel" id="support">
+      <span id="toolkit" class="anchor-alias" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2 class="display">Find the support <span class="mark">you need</span></h2>
+          <p class="lead">Explore grants, compute resources, talent programmes, and other AI support schemes available in Singapore. We've brought together official resources from across government agencies to help you find what you're looking for.</p>
+        </div>
+        <div class="filters reveal">
+          <label class="select">
+            <span class="select-label">I'm looking for</span>
+            <select id="purpose"><option value="all">All support</option><option value="Grants">Grants</option><option value="Investment and tax incentives">Investment and tax incentives</option><option value="Building AI solutions">Building AI solutions</option><option value="Compute and models">Compute and models</option><option value="Finding customers and partners">Finding customers and partners</option><option value="Testing and governance">Testing and governance</option><option value="Talent and training">Talent and training</option><option value="Setting up in Singapore">Setting up in Singapore</option></select>
+          </label>
+          <label class="select">
+            <span class="select-label">For</span>
+            <select id="audience"><option value="all">Everyone</option><option value="companies">Companies</option><option value="startups">Startups</option><option value="researchers">Researchers</option></select>
+          </label>
+          <label class="search" for="tq"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span class="sr-only">Search grants and support</span>
+            <input id="tq" type="search" placeholder="Search, e.g. grant, talent, compute">
+          </label>
+        </div>
+        <p class="results-count" id="tool-results" aria-live="polite"></p>
+        <div class="tool-list" id="tools">
+          <a class="tool" href="https://www.enterprisesg.gov.sg/financial-support/edge-grant" target="_blank" rel="noopener noreferrer" data-purpose="Grants" data-audience="companies"><span class="badge">Grants</span><h3>EDGE grant</h3><p class="tool-what">Co-funds new projects that upgrade your capabilities, improve efficiency or take you overseas. Up to 70% for SMEs and 50% for larger firms, capped at S$100,000 a year.</p><p class="tool-how"><strong>How to use it:</strong> Find your activity with the BizSG recommender or an Enterprise Singapore adviser, then claim once the project is completed and paid for.</p><span class="src">Enterprise Singapore · For companies</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://www.startupsg.gov.sg/programmes/4894/startup-sg-founder" target="_blank" rel="noopener noreferrer" data-purpose="Grants" data-audience="startups"><span class="badge">Grants</span><h3>Startup SG Founder</h3><p class="tool-what">A startup capital grant plus a year of mentorship for first-time founders with an innovative business idea.</p><p class="tool-how"><strong>How to use it:</strong> Apply through one of Startup SG's accredited mentor partners, who assess your idea and mentor you through the programme.</p><span class="src">Startup SG · For startups</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://www.startupsg.gov.sg/programmes/4897/startup-sg-tech" target="_blank" rel="noopener noreferrer" data-purpose="Grants" data-audience="startups"><span class="badge">Grants</span><h3>Startup SG Tech</h3><p class="tool-what">Grants for startups taking their own technology, including AI, from proof of concept to proof of value.</p><p class="tool-how"><strong>How to use it:</strong> Submit a technical proposal during an open call; projects are judged on technical merit and commercial potential.</p><span class="src">Startup SG · For startups</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://www.enterprisesg.gov.sg/financial-support/Co-Innovation-Programmes" target="_blank" rel="noopener noreferrer" data-purpose="Grants" data-audience="companies"><span class="badge">Grants</span><h3>Global Innovation Alliance co-innovation</h3><p class="tool-what">Funding for a Singapore company to co-develop a market-ready product with an overseas partner, with up to 70% support for calls launched from April 2026.</p><p class="tool-how"><strong>How to use it:</strong> Find a partner through the programme's matchmaking, register interest in an open call, then submit a joint proposal. You need at least 30% local ownership.</p><span class="src">Enterprise Singapore · For companies</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://aisingapore.org/research/joint-grant-call/" target="_blank" rel="noopener noreferrer" data-purpose="Grants" data-audience="researchers"><span class="badge">Grants</span><h3>AI research grant calls</h3><p class="tool-what">Competitive research funding for AI teams at Singapore universities and research institutes, including joint calls that pair AI and social science experts.</p><p class="tool-how"><strong>How to use it:</strong> Watch the page for open calls, then submit a proposal through your university or research institute before the deadline.</p><span class="src">AI Singapore · For researchers</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://grants.gobusiness.gov.sg/support-directory?query=AI&amp;page=0&amp;pageSize=25" target="_blank" rel="noopener noreferrer" data-purpose="Grants" data-audience="companies"><span class="badge">Grants</span><h3>AI grants and toolkits on GoBusiness</h3><p class="tool-what">The government's grants directory, already filtered for AI, so you only see the relevant grants and programmes.</p><p class="tool-how"><strong>How to use it:</strong> Open the list, check each scheme's eligibility, and follow its link to the agency that runs it.</p><span class="src">GoBusiness · For companies</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://www.mas.gov.sg/schemes-and-initiatives/Artificial-Intelligence-and-Data-Analytics-AIDA-Grant" target="_blank" rel="noopener noreferrer" data-purpose="Grants" data-audience="companies"><span class="badge">Grants</span><h3>AIDA grant</h3><p class="tool-what">Co-funds financial institutions adopting AI and data analytics, under MAS's Financial Sector Technology and Innovation scheme.</p><p class="tool-how"><strong>How to use it:</strong> Financial institutions apply to MAS with a project proposal. Check the page for the current criteria.</p><span class="src">Monetary Authority of Singapore · For companies</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://www.startupsg.gov.sg/programmes/4895/startup-sg-equity" target="_blank" rel="noopener noreferrer" data-purpose="Investment and tax incentives" data-audience="startups"><span class="badge">Investment and tax incentives</span><h3>Startup SG Equity</h3><p class="tool-what">Government co-investment alongside private investors in Singapore-based deep tech startups, now topped up with S$1 billion to back growth-stage companies too.</p><p class="tool-how"><strong>How to use it:</strong> There's no direct application: raise your round with a qualifying private investor, and the government co-invests alongside them.</p><span class="src">Startup SG · For startups</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://www.iras.gov.sg/schemes/disbursement-schemes/enterprise-innovation-scheme-(eis)" target="_blank" rel="noopener noreferrer" data-purpose="Investment and tax incentives" data-audience="companies"><span class="badge">Investment and tax incentives</span><h3>Enterprise Innovation Scheme</h3><p class="tool-what">Tax deductions for innovation spending, including 400% on up to S$50,000 of qualifying AI spending a year for YA 2027 and YA 2028.</p><p class="tool-how"><strong>How to use it:</strong> Claim the enhanced deduction in your company's annual tax filing, and keep records of your qualifying costs.</p><span class="src">IRAS · For companies</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://aisingapore.org/innovation/100e/" target="_blank" rel="noopener noreferrer" data-purpose="Building AI solutions" data-audience="companies"><span class="badge">Building AI solutions</span><h3>100 Experiments (100E)</h3><p class="tool-what">AI Singapore's engineers and apprentices build a working AI solution for your business problem, with up to S$150,000 co-funding.</p><p class="tool-how"><strong>How to use it:</strong> Contact AI Singapore with your problem statement. You match the funding with your own cash and manpower.</p><span class="src">AI Singapore · For companies</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://www.disg.gov.sg/enterprise-compute-initiative/" target="_blank" rel="noopener noreferrer" data-purpose="Building AI solutions" data-audience="companies"><span class="badge">Building AI solutions</span><h3>Enterprise Compute Initiative</h3><p class="tool-what">Cloud credits, AI tools and expert consultancy to build and deploy an AI solution, with 70% of consultancy costs covered, up to S$105,000.</p><p class="tool-how"><strong>How to use it:</strong> Apply on the Digital Industry Singapore website. You'll need at least 10 Singapore-based staff, a tech team and prior AI project experience.</p><span class="src">Digital Industry Singapore · For companies</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://www.enterprisesg.gov.sg/grow-your-business/boost-capabilities/growth-and-transformation/champions-of-ai-programme" target="_blank" rel="noopener noreferrer" data-purpose="Building AI solutions" data-audience="companies"><span class="badge">Building AI solutions</span><h3>Champions of AI</h3><p class="tool-what">End-to-end support for leading companies ready to transform their whole business with AI, from roadmap to workforce training.</p><p class="tool-how"><strong>How to use it:</strong> Register your interest on Enterprise Singapore's page. Shortlisted companies are contacted for a tailored programme.</p><span class="src">Enterprise Singapore · For companies</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://help.nscc.sg/aspire2a/nscc-call-for-project/" target="_blank" rel="noopener noreferrer" data-purpose="Compute and models" data-audience="researchers"><span class="badge">Compute and models</span><h3>NSCC call for projects</h3><p class="tool-what">Time on Singapore's national supercomputers, including GPUs, for research projects.</p><p class="tool-how"><strong>How to use it:</strong> Submit a project proposal during an NSCC call. Check the page for the next intake and its guidelines.</p><span class="src">NSCC Singapore · For researchers</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://sea-lion.ai/" target="_blank" rel="noopener noreferrer" data-purpose="Compute and models" data-audience="all"><span class="badge">Compute and models</span><h3>SEA-LION</h3><p class="tool-what">Open-source language models built for Southeast Asian languages and cultures.</p><p class="tool-how"><strong>How to use it:</strong> Download the models for free and build them into your own products or research.</p><span class="src">AI Singapore · For everyone</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://www.developer.tech.gov.sg/guidelines/procurement/imda-accreditation" target="_blank" rel="noopener noreferrer" data-purpose="Finding customers and partners" data-audience="companies"><span class="badge">Finding customers and partners</span><h3>IMDA Accreditation</h3><p class="tool-what">IMDA assesses a Singapore tech company's product and capabilities, so government agencies can buy from you with more confidence.</p><p class="tool-how"><strong>How to use it:</strong> Apply to IMDA with your product. Accredited companies get easier access to government procurement opportunities.</p><span class="src">IMDA · For companies</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://www.openinnovationnetwork.gov.sg/" target="_blank" rel="noopener noreferrer" data-purpose="Finding customers and partners" data-audience="all"><span class="badge">Finding customers and partners</span><h3>Open Innovation Network</h3><p class="tool-what">The national platform for innovation challenges posted by companies and agencies looking for solutions.</p><p class="tool-how"><strong>How to use it:</strong> Browse the open challenges, pick one that fits your solution, and submit a proposal before the deadline.</p><span class="src">Enterprise Singapore and IMDA · For everyone</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://aiverifyfoundation.sg/" target="_blank" rel="noopener noreferrer" data-purpose="Testing and governance" data-audience="all"><span class="badge">Testing and governance</span><h3>AI Verify</h3><p class="tool-what">A free, open-source toolkit to test your AI models for fairness, explainability and robustness.</p><p class="tool-how"><strong>How to use it:</strong> Run the toolkit on your model and use its report to show customers and regulators how your AI performs.</p><span class="src">AI Verify Foundation · For everyone</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://github.com/aiverify-foundation/moonshot" target="_blank" rel="noopener noreferrer" data-purpose="Testing and governance" data-audience="all"><span class="badge">Testing and governance</span><h3>Project Moonshot</h3><p class="tool-what">An open-source toolkit for testing and red-teaming large language model applications.</p><p class="tool-how"><strong>How to use it:</strong> Install it, run its benchmarks and red-teaming tests on your app before launch, and fix what it finds.</p><span class="src">AI Verify Foundation · For everyone</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://aiverifyfoundation.sg/wp-content/uploads/2024/06/Model-AI-Governance-Framework-for-Generative-AI-6-June-2024.pdf" target="_blank" rel="noopener noreferrer" data-purpose="Testing and governance" data-audience="companies"><span class="badge">Testing and governance</span><h3>Model AI Governance Framework</h3><p class="tool-what">Singapore's practical guide to deploying generative AI responsibly, across nine dimensions of trust.</p><p class="tool-how"><strong>How to use it:</strong> Use it as a checklist when you design, test and roll out generative AI in your organisation.</p><span class="src">AI Verify Foundation · For companies</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://aisingapore.org/research/phd-fellowship/" target="_blank" rel="noopener noreferrer" data-purpose="Talent and training" data-audience="researchers"><span class="badge">Talent and training</span><h3>AISG PhD Fellowship</h3><p class="tool-what">Fellowships for outstanding PhD candidates doing AI research at Singapore's universities.</p><p class="tool-how"><strong>How to use it:</strong> Apply through your university during an intake window. Guidelines and deadlines are on the page.</p><span class="src">AI Singapore · For researchers</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://aiap.sg/apprenticeship/" target="_blank" rel="noopener noreferrer" data-purpose="Talent and training" data-audience="companies"><span class="badge">Talent and training</span><h3>AI Apprenticeship Programme</h3><p class="tool-what">A full-time programme that trains Singapore Citizens as AI engineers on real industry projects.</p><p class="tool-how"><strong>How to use it:</strong> Companies can bring a real AI project for apprentices or hire graduates; individuals apply to join a cohort.</p><span class="src">AI Singapore · For companies</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://www.imda.gov.sg/how-we-can-help/techskills-accelerator-tesa" target="_blank" rel="noopener noreferrer" data-purpose="Talent and training" data-audience="companies"><span class="badge">Talent and training</span><h3>TechSkills Accelerator</h3><p class="tool-what">IMDA's programme to train and upskill tech talent, including company-led training for AI, data and software roles.</p><p class="tool-how"><strong>How to use it:</strong> Companies apply to run a company-led training programme and get support to train new hires on the job.</p><span class="src">IMDA · For companies</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://employer.mycareersfuture.gov.sg/" target="_blank" rel="noopener noreferrer" data-purpose="Talent and training" data-audience="companies"><span class="badge">Talent and training</span><h3>MyCareersFuture for employers</h3><p class="tool-what">Singapore's national jobs portal for reaching local tech and AI talent.</p><p class="tool-how"><strong>How to use it:</strong> Log in with Corppass and post your roles. Advertising here is also required before you hire on an Employment Pass.</p><span class="src">Workforce Singapore · For companies</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://www.enterprisesg.gov.sg/grow-your-business/innovate-with-us/innovation-talent/tech-at-sg" target="_blank" rel="noopener noreferrer" data-purpose="Setting up in Singapore" data-audience="startups"><span class="badge">Setting up in Singapore</span><h3>Tech@SG</h3><p class="tool-what">Helps fast-growing tech companies secure Employment Passes for the critical global talent they need to scale.</p><p class="tool-how"><strong>How to use it:</strong> Eligible companies apply through Enterprise Singapore or EDB, and accepted firms get support with their work pass applications.</p><span class="src">Enterprise Singapore · For startups</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass" target="_blank" rel="noopener noreferrer" data-purpose="Setting up in Singapore" data-audience="all"><span class="badge">Setting up in Singapore</span><h3>ONE Pass</h3><p class="tool-what">A personalised work pass for top talent, including researchers. A new AI and Tech track opens on 28 January 2027.</p><p class="tool-how"><strong>How to use it:</strong> Apply to the Ministry of Manpower if you meet the salary or achievement criteria. The pass isn't tied to one employer.</p><span class="src">Ministry of Manpower · For everyone</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://www.edb.gov.sg/en/how-we-help/global-founder-programme" target="_blank" rel="noopener noreferrer" data-purpose="Setting up in Singapore" data-audience="startups"><span class="badge">Setting up in Singapore</span><h3>Global Founder Programme</h3><p class="tool-what">Support for experienced founders launching their next venture from Singapore, including introductions to investors.</p><p class="tool-how"><strong>How to use it:</strong> Apply through EDB's online form. It's for founders with a strong track record of building companies.</p><span class="src">EDB · For startups</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+          <a class="tool" href="https://www.edb.gov.sg/" target="_blank" rel="noopener noreferrer" data-purpose="Setting up in Singapore" data-audience="companies"><span class="badge">Setting up in Singapore</span><h3>Economic Development Board</h3><p class="tool-what">Singapore's investment promotion agency, helping global companies set up, expand and anchor operations here.</p><p class="tool-how"><strong>How to use it:</strong> Contact EDB about your expansion plans to explore incentives, connections and support.</p><span class="src">EDB · For companies</span><span class="go">Official page ↗<span class="sr-only"> (opens in a new tab)</span></span></a>
+        </div>
+        <p class="empty" id="tool-empty" hidden>Nothing matches that search. Try a broader word, such as "grant" or "talent".</p>
+        <div class="more-row"><button class="btn btn--outline" type="button" id="tool-more">Show more</button></div>
+        <p class="checked">Last checked: 29 November 2026. Schemes change, so always confirm details on the official page.</p>
+      </div>
+    </section>
+
+    <!-- SMALL SECTION: leads to a related page -->
+    <section class="section small-section">
+      <div class="wrap small-grid">
+        <div class="reveal">
+          <h2 class="display">Want to be there next time?</h2>
+          <p class="lead">Recaps capture the takeaways. Being in the room sparks the collaboration.</p>
+          
+        </div>
+        <a class="link-arrow small-link reveal" href="happenings.html#calendar">Explore upcoming events</a>
+      </div>
+    </section>
+
+    <!-- BUILD WITH US: same photo-wall band as Home's "Let's work together" -->
+    <section class="together-wall" id="build-with-us">
+      <div class="wall" aria-hidden="true"><img src="assets/img/web/talk.webp" alt="" loading="lazy"><img src="assets/img/web/networking.webp" alt="" loading="lazy"><img src="assets/img/web/happenings.webp" alt="" loading="lazy"><img src="assets/img/web/cowork.webp" alt="" loading="lazy"><img src="assets/img/web/community.webp" alt="" loading="lazy"><img src="assets/img/web/space-wide.webp" alt="" loading="lazy"><img src="assets/img/web/lta.webp" alt="" loading="lazy"><img src="assets/img/web/2026.webp" alt="" loading="lazy"><img src="assets/img/web/switch.webp" alt="" loading="lazy"><img src="assets/img/web/ole.webp" alt="" loading="lazy"><img src="assets/img/web/space.webp" alt="" loading="lazy"><img src="assets/img/web/home-hero.webp" alt="" loading="lazy"></div>
+      <div class="wrap together reveal">
+        <h2 class="display">Build what’s next, together.</h2>
+        <a class="btn btn--big" href="https://go.gov.sg/lai-interestform" target="_blank" rel="noopener noreferrer">Start a conversation</a>
+      </div>
+    </section>
   </main>
 
-  <div id="footer-placeholder"></div>
+  <div id="site-footer"></div>
 
-  <!-- Lightbox -->
-  <div class="lightbox-overlay" id="lightbox-overlay">
-    <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous">&#8249;</button>
-    <div class="lightbox-content">
-      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
-      <img id="lightbox-image" src="" alt="">
-      <p class="lightbox-caption" id="lightbox-caption"></p>
-    </div>
-    <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next">&#8250;</button>
-  </div>
-
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" aria-label="Back to top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-  <script src="assets/vendor/php-email-form/validate.js" defer></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js" defer></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js" defer></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js" defer></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js" defer></script>
-  <script src="assets/js/include.js?v=5" defer></script>
-
-  <!-- ============================================ -->
-  <!-- CUSTOM SMOOTH SCROLL LOGIC                   -->
-  <!-- ============================================ -->
+  <script src="assets/js/lorong-data.js?v=11"></script>
+  <script src="assets/js/lorong.js?v=40"></script>
   <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      // 1. One-time Reveal on Scroll
-      const revealElements = document.querySelectorAll('.scroll-reveal');
-      const revealObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            revealObserver.unobserve(entry.target);
-          }
-        });
-      }, { root: null, rootMargin: '0px 0px -10% 0px', threshold: 0.1 });
-      revealElements.forEach(el => revealObserver.observe(el));
+    (function () {
+      // How many cards to show at first, by screen size: phone, tablet, laptop
+      function fit(phone, tablet, laptop) { var w = window.innerWidth; return w < 700 ? phone : (w < 1100 ? tablet : laptop); }
+      function esc(t) { return String(t || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
-      // 2. Fluid Scroll-Linked Headers (Dynamic Scaling & Odometer Reveal)
-      const fluidContainers = document.querySelectorAll('.fluid-header-container');
-      let ticking = false;
-      function updateScrollAnimations() {
-        const viewHeight = window.innerHeight;
-        fluidContainers.forEach(container => {
-           const inner = container.querySelector('.fluid-header-inner');
-           if (!inner) return;
-           const rect = container.getBoundingClientRect();
-           const revealStart = viewHeight * 0.95;
-           const revealEnd = viewHeight * 0.70;
-           let opacity = 1; let yOffset = 0; let scale = 1;
-           if (rect.top > revealStart) {
-             opacity = 0; yOffset = 60; scale = 0.85;
-             inner.classList.remove('is-revealed');
-           } else if (rect.top > revealEnd) {
-             const progress = (revealStart - rect.top) / (revealStart - revealEnd);
-             const ease = 1 - Math.pow(1 - progress, 3);
-             opacity = ease; yOffset = (1 - ease) * 60; scale = 0.85 + (ease * 0.15);
-             inner.classList.add('is-revealed');
-           } else {
-             opacity = 1; scale = 1;
-             const parallaxProgress = (revealEnd - rect.top) / revealEnd;
-             yOffset = -(parallaxProgress * 40);
-           }
-           inner.style.opacity = opacity;
-           inner.style.transform = `translateY(${yOffset}px) scale(${scale})`;
-        });
-        ticking = false;
+      // ----- Event recaps: talk recaps (infographics) and Paper Club papers in one grid, one topic filter, newest first -----
+      var THEMES = {"Agents and LLMs": ["Agentic AI", "NLP", "Generative AI", "RAG", "LLM Ops", "Context Engineering", "Voice AI", "Multimodal AI", "Hallucinations", "Software Engineering", "Embeddings", "Reasoning"], "Safety and evals": ["Security", "Evals", "Alignment", "Privacy", "Deepfakes", "Fairness & Bias", "Federated Learning", "Synthetic Data", "Cybersecurity", "AI Safety", "Anomaly Detection"], "Robotics and vision": ["Robotics", "Embodied AI", "Computer Vision", "Spatial AI", "Edge AI", "Digital Twins", "World Models", "Geospatial AI", "OCR"], "Healthcare": ["Healthcare", "BioPharma"], "Infrastructure and research": ["Infrastructure", "Quantum Computing", "Reinforcement Learning", "Neuroscience"], "Sustainability and public good": ["Sustainability", "AI for Good"], "Work, learning and culture": ["Workforce", "Education", "Culture", "AI Ecosystem", "Policy"], "Industry use cases": ["Finance", "Gaming", "Marketing", "Recommender Systems"]};
+      var talks = LAI.infographics.map(function (x) { return { kind: "talk", sort: String(x.date || ""), tags: x.tags || [], hay: (x.title + " " + (x.tags || []).join(" ")).toLowerCase(), item: x }; });
+      var papers = (LAI.papers || []).filter(function (p) { return !p.upcoming; }).map(function (p) {
+        return { kind: "paper", sort: String(p.iso || ""), tags: p.tags || [], hay: [p.title, p.authors, p.led, "paper club", (p.tags || []).join(" ")].join(" ").toLowerCase(), item: p };
+      });
+      var all = talks.concat(papers);
+      var themeSel = document.getElementById("theme");
+      document.getElementById("topic-group").innerHTML = Object.keys(THEMES).map(function (t) { return '<option value="' + t + '">' + t + '</option>'; }).join("");
+      var theme = "all", query = "", shown = fit(3, 6, 8), visible = [], visibleTalks = [];
+      var grid = document.getElementById("grid"), more = document.getElementById("more");
+      var lb = LAI.lightbox(function () { return visibleTalks; });
+      function inTheme(tags, th) { return th === "all" || (THEMES[th] && tags.some(function (t) { return THEMES[th].indexOf(t) > -1; })); }
+      function matches(x) { var ok = theme.indexOf("fmt:") === 0 ? x.kind === theme.slice(4) : inTheme(x.tags, theme); return ok && (!query || x.hay.indexOf(query) > -1); }
+      function paperCard(p) {
+        return '<article class="pc-card pc-card--mixed">' +
+          '<p class="pc-meta"><span class="pc-badge">Paper Club</span><time datetime="' + esc(p.iso) + '">' + esc(p.date) + '</time></p>' +
+          '<h3 class="pc-title">' + esc(p.title) + '</h3>' +
+          (p.authors ? '<p class="pc-authors">' + esc(p.authors) + '</p>' : "") +
+          '<details class="pc-more"><summary>' + (p.from === "discussion" ? "Three takeaways from the discussion" : "Key points from the paper") + '</summary><ol class="pc-takeaways">' + (p.takeaways || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ol></details>' +
+          '<p class="pc-led"><span>Discussion led by</span> ' + esc(p.led) + '</p>' +
+          '<a class="pc-read" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' + esc(p.label || "Read the paper") + ' <span aria-hidden="true">↗</span></a></article>';
       }
-      window.addEventListener('scroll', () => { if (!ticking) { window.requestAnimationFrame(updateScrollAnimations); ticking = true; } });
-      updateScrollAnimations();
-    });
+      function render() {
+        visible = all.filter(matches).sort(function (a, b) { return b.sort.localeCompare(a.sort); });
+        var page = visible.slice(0, shown);
+        visibleTalks = visible.filter(function (x) { return x.kind === "talk"; }).map(function (x) { return x.item; });
+        grid.innerHTML = page.map(function (x) {
+          return x.kind === "talk" ? LAI.infographicCard(x.item, visibleTalks.indexOf(x.item)) : paperCard(x.item);
+        }).join("");
+        var nP = visible.filter(function (x) { return x.kind === "paper"; }).length, nT = visible.length - nP;
+        var parts = [];
+        if (nT) parts.push(nT + (nT === 1 ? " infographic" : " infographics"));
+        if (nP) parts.push(nP + (nP === 1 ? " paper" : " papers"));
+        document.getElementById("results").textContent = visible.length ? "Showing " + Math.min(shown, visible.length) + " of " + visible.length + " (" + parts.join(" and ") + ")" : "";
+        document.getElementById("empty").hidden = visible.length !== 0;
+        more.hidden = visible.length <= shown;
+      }
+      themeSel.addEventListener("change", function () { theme = themeSel.value; shown = fit(3, 6, 8); render(); });
+      document.getElementById("q").addEventListener("input", function (e) { query = e.target.value.trim().toLowerCase(); shown = fit(3, 6, 8); render(); });
+      more.addEventListener("click", function () { shown += fit(3, 6, 8); render(); });
+      grid.addEventListener("click", function (e) { var c = e.target.closest(".ig-card"); if (c) lb.open(Number(c.dataset.index)); });
+
+      // ----- Tabs: the address picks the tab (#library, #papers, #support; old #toolkit still works) -----
+      var panels = Array.prototype.slice.call(document.querySelectorAll(".res-panel"));
+      var tabLinks = Array.prototype.slice.call(document.querySelectorAll(".res-tab"));
+      function pick(hash) {
+        var id = (hash || "").replace("#", "");
+        if (id === "toolkit") id = "support";
+        if (id === "papers") id = "library";
+        if (!panels.some(function (p) { return p.id === id; })) id = "library";
+        panels.forEach(function (p) { p.hidden = (p.dataset.panel || p.id) !== id; });
+        tabLinks.forEach(function (t) { t.setAttribute("aria-current", t.dataset.tab === id ? "page" : "false"); });
+        render();
+        return id;
+      }
+      tabLinks.forEach(function (t) {
+        t.addEventListener("click", function (e) {
+          e.preventDefault();
+          pick(t.dataset.tab);
+          history.replaceState(null, "", "#" + t.dataset.tab);
+          if (window.gtag) gtag("event", "filter_click", { filter_value: t.dataset.tab, cta_section: "resources-tabs", page_name: "resources.html" });
+        });
+      });
+      window.addEventListener("hashchange", function () {
+        pick(location.hash);
+        document.querySelector(".res-tabs").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      pick(location.hash);
+      if (/^#(library|papers|support|toolkit)$/.test(location.hash)) {
+        setTimeout(function () { document.querySelector(".res-tabs").scrollIntoView({ block: "start" }); }, 50);
+      }
+
+      // ----- Grants and support -----
+      var purpose = "all", audience = "all", tq = "", tShown = fit(2, 4, 4);
+      var cards = Array.prototype.slice.call(document.querySelectorAll("#tools .tool"));
+      var tMore = document.getElementById("tool-more");
+      function filterTools() {
+        var hits = cards.filter(function (t) {
+          var a = t.dataset.audience;
+          var okP = purpose === "all" || t.dataset.purpose === purpose;
+          var okA = audience === "all" || a === audience || a === "all";
+          var okT = !tq || t.textContent.toLowerCase().indexOf(tq) > -1;
+          return okP && okA && okT;
+        });
+        cards.forEach(function (t) { t.hidden = true; });
+        hits.slice(0, tShown).forEach(function (t) { t.hidden = false; });
+        document.getElementById("tool-results").textContent = "Showing " + Math.min(tShown, hits.length) + " of " + hits.length;
+        document.getElementById("tool-empty").hidden = hits.length > 0;
+        tMore.hidden = hits.length <= tShown;
+      }
+      document.getElementById("purpose").addEventListener("change", function (e) { purpose = e.target.value; tShown = fit(2, 4, 4); filterTools(); });
+      document.getElementById("audience").addEventListener("change", function (e) { audience = e.target.value; tShown = fit(2, 4, 4); filterTools(); });
+      document.getElementById("tq").addEventListener("input", function (e) { tq = e.target.value.trim().toLowerCase(); tShown = fit(2, 4, 4); filterTools(); });
+      tMore.addEventListener("click", function () { tShown += fit(2, 4, 4); filterTools(); });
+      filterTools();
+    })();
   </script>
-
-  <!-- ============================================ -->
-  <!-- INFOGRAPHICS: DATA, FILTER PANEL, LIGHTBOX   -->
-  <!-- ============================================ -->
-  <script>
-    const INFOGRAPHICS = [
-      { title: "10/21 Cybersecurity (Preet, Enginelitix.ai)", img: "assets/img/infographics/2026/10_21 Cybersecurity (Preet, Enginelitix.ai).png", tags: ["Cybersecurity", "Security"] },
-      { title: "10/21 Cybersecurity (Keong Cheng, Evan & Sung Won, MAS)", img: "assets/img/infographics/2026/10_21 Cybersecurity Keong Cheng, Evan & Sung Won, MAS).png", tags: ["Cybersecurity", "Finance"] },
-      { title: "10/14 SWE (Mitchell, Cognition)", img: "assets/img/infographics/2026/10_14 SWE (Mitchell, Cognition).jpg", tags: ["Software Engineering", "Agentic AI"] },
-      { title: "10/14 SWE (Najib, AI Singapore)", img: "assets/img/infographics/2026/10_14 SWE (Najib, AI Singapore).png", tags: ["Software Engineering", "Agentic AI"] },
-      { title: "10/07 Embedding & Speech AI (Raymond & Peerat, AI Singapore & Vincent, GoTo Group)", img: "assets/img/infographics/2026/10_07 Embedding & Speech AI (Raymond & Peerat, AI Singapore & Vincent, GoTo Group).jpg", tags: ["Embeddings", "Voice AI"] },
-      { title: "09/23 Signals & Detection (Dr Renuga, AStar)", img: "assets/img/infographics/2026/09_23 Signals & Detection (Dr Renuga, AStar).jpg", tags: ["Anomaly Detection", "AI for Good"] },
-      { title: "09/23 Signals & Detection (Ivan, Standard Chartered Bank)", img: "assets/img/infographics/2026/09_23 Signals & Detection (Ivan, Standard Chartered Bank).jpg", tags: ["Anomaly Detection", "Finance"] },
-      { title: "09/23 Signals & Detection (Yuge, OCBS AI Labs)", img: "assets/img/infographics/2026/09_23 Signals & Detection (Yuge, OCBS AI Labs).jpg", tags: ["Anomaly Detection", "Finance"] },
-      { title: "09/16 Agents & Evals Round II (Fahim, Arize AI)", img: "assets/img/infographics/2026/09_16 Agents & Evals Round II (Fahim, Arize AI).jpg", tags: ["Agentic AI", "Evals"] },
-      { title: "09/16 Agents & Evals Round II (Nazran, Zuno Carbon)", img: "assets/img/infographics/2026/09_16 Agents & Evals Round II (Nazran, Zuno Carbon).jpg", tags: ["Agentic AI", "Evals"] },
-      { title: "09/16 Agents & Evals Round II (Timothy, Resaro)", img: "assets/img/infographics/2026/09_16 Agents & Evals Round II (Timothy, Resaro).jpg", tags: ["Agentic AI", "Evals"] },
-      { title: "09/09 Zurich's AI Ecosystem (Dr Jurg, Geomatics)", img: "assets/img/infographics/2026/09_09 Zurich's AI Ecosystem (Dr Jurg, Geomatics).jpg", tags: ["AI Ecosystem", "Geospatial AI"] },
-      { title: "09/09 Zurich's AI Ecosystem (Noemi, REOR2O)", img: "assets/img/infographics/2026/09_09 Zurich's AI Ecosystem (Noemi, REOR2O).jpg", tags: ["AI Ecosystem", "Culture"] },
-      { title: "09/09 Zurich's AI Ecosystem (Raphael, Office for Economy, Zurich)", img: "assets/img/infographics/2026/09_09 Zurich's AI Ecosystem (Raphael, Office for Economy, Zurich).jpg", tags: ["AI Ecosystem", "Policy"] },
-      { title: "09/02 Spatial & Edge AI (Alex Low, Klass)", img: "assets/img/infographics/2026/09_02 Spatial & Edge AI (Alex Low, Klass).png", tags: ["Edge AI", "Spatial AI"] },
-      { title: "09/02 Spatial & Edge AI (Fangzhou, Ropedia)", img: "assets/img/infographics/2026/09_02 Spatial & Edge AI (Fangzhou, Ropedia).jpg", tags: ["Edge AI", "Spatial AI"] },
-      { title: "09/02 Spatial & Edge AI (Germayne & Joshua, GoTo Group)", img: "assets/img/infographics/2026/09_02 Spatial & Edge AI (Germayne & Joshua, GoTo Group).jpg", tags: ["Edge AI", "Spatial AI"] },
-      { title: "08/26 OCR (Dr Yiming, AStar & Huang Jie, Standard Chartered)", img: "assets/img/infographics/2026/08_26 OCR (Dr Yiming, AStar & Huang Jie, Standard Chartered).jpg", tags: ["OCR", "Computer Vision"] },
-      { title: "08/26 OCR (Yuxuan & Yuanxing, OCBC AI Labs)", img: "assets/img/infographics/2026/08_26 OCR (Yuxuan & Yuanxing, OCBC AI Labs).jpg", tags: ["OCR", "Computer Vision"] },
-      { title: "08/19 Agents Round VI (Chris & Brandon, Cohere)", img: "assets/img/infographics/2026/08_19 Agents Round VI (Chris & Brandon, Cohere).jpg", tags: ["Agentic AI", "LLM Ops"] },
-      { title: "08/19 Agents Round VI (Xiaoneng & Kwang Yang, Huawei)", img: "assets/img/infographics/2026/08_19 Agents Round VI (Xiaoneng & Kwang Yang, Huawei).jpg", tags: ["Agentic AI", "LLM Ops"] },
-      { title: "08/12 AI X Healthcare IV (Dr Ankur)", img: "assets/img/infographics/2026/08_12 AI X Healthcare IV (Dr Ankur).png", tags: ["Healthcare", "LLM Ops"] },
-      { title: "08/12 AI X Healthcare IV (Peter)", img: "assets/img/infographics/2026/08_12 AI X Healthcare IV (Peter).png", tags: ["Healthcare", "Computer Vision"] },
-      { title: "08/12 Healthcare Round VI (Dr Ankur)", img: "assets/img/infographics/2026/08_12 Healthcare Round VI (Dr Ankur).jpg", tags: ["Healthcare", "AI for Good"] },
-      { title: "08/12 Healthcare Round VI (Yusuke, Qritive)", img: "assets/img/infographics/2026/08_12 Healthcare Round VI (Yusuke,Qritive).jpg", tags: ["Healthcare", "Computer Vision"] },
-      { title: "08/06 Singaporean (Zheng Weihua, AStar)", img: "assets/img/infographics/2026/08_06 Singaporean (Zheng Weihua, AStar).jpg", tags: ["Culture", "AI Ecosystem"] },
-      { title: "08/05 AI X Singaporean (Yugin)", img: "assets/img/infographics/2026/08_05 AI X Singaporean (Yugin).png", tags: ["Culture"] },
-      { title: "07/08 Computer Vision Round II (Hu Zhi, Klass)", img: "assets/img/infographics/2026/07_08 Computer Vision Round II (Hu Zhi, Klass).jpg", tags: ["Computer Vision"] },
-      { title: "07/08 Computer Vision Round II (Prof Venu, Empire AI)", img: "assets/img/infographics/2026/07_08 Computer Vision Round II (Prof Venu, Empire AI).jpg", tags: ["Computer Vision"] },
-      { title: "07/01 Agents Round V (Christopher Hao, Airia)", img: "assets/img/infographics/2026/07_01 Agents Round V (Christopher Hao, Airia).jpg", tags: ["Agentic AI"] },
-      { title: "07/01 Agents Round V (John Ang, Hasky Tech)", img: "assets/img/infographics/2026/07_01 Agents Round V (John Ang, Hasky Tech).jpg", tags: ["Agentic AI"] },
-      { title: "07/01 Agents Round V (Vinoth, Monstar X)", img: "assets/img/infographics/2026/07_01 Agents Round V (Vinoth, Monstar X).jpg", tags: ["Agentic AI"] },
-      { title: "06/24 Hacking & Control (Benjamin Goh, Dynamo AI)", img: "assets/img/infographics/2026/06_24 Hacking & Control (Benjamin Goh, Dynamo AI).jpg", tags: ["Security", "AI Safety"] },
-      { title: "06/24 Hacking & Control (Haoyu Wang, AIDX)", img: "assets/img/infographics/2026/06_24 Hacking & Control (Haoyu Wang, AIDX).jpg", tags: ["Security", "AI Safety"] },
-      { title: "06/24 Hacking & Control (Zayne Zhang, Hacktron AI)", img: "assets/img/infographics/2026/06_24 Hacking & Control (Zayne Zhang, Hacktron AI).jpg", tags: ["Security", "AI Safety"] },
-      { title: "06/10 Physical World Models (FangZhou Hong, Ropedia)", img: "assets/img/infographics/2026/06_10 Physcial World Models (FangZhou Hong, Ropedia).jpg", tags: ["World Models", "Embodied AI"] },
-      { title: "06/03 Agents & Evals (Liam Bush & Allen He, LangChain)", img: "assets/img/infographics/2026/06_03 Agents & Evals (Liam Bush & Allen He, LangChain).jpg", tags: ["Agentic AI", "Evals"] },
-      { title: "06/03 Agents & Evals (Yu Tao, Huawei)", img: "assets/img/infographics/2026/06_03 Agents & Evals (Yu Tao, Huawei).jpg", tags: ["Agentic AI", "Evals"] },
-      { title: "05/20 Reasoning & Orchestration (Abhishek, PebbleRoad)", img: "assets/img/infographics/2026/05_20 Reasoning & Orchestration (Abhishek, PebbleRoad).jpg", tags: ["Reasoning", "Agentic AI"] },
-      { title: "05/20 Reasoning & Orchestration (David & Ren Xuezhe, OCBC AI Labs)", img: "assets/img/infographics/2026/05_20 Reasoning & Orchestration (David & Ren Xuezhe, OCBC AI Labs).jpg", tags: ["Reasoning", "Agentic AI"] },
-      { title: "05/13 Healthcare Round V (Sheena, NTU)", img: "assets/img/infographics/2026/05_13 Healthcare Round V (Sheena, NTU).jpg", tags: ["Healthcare"] },
-      { title: "05/13 Healthcare Round V (Tau Ming, SGH)", img: "assets/img/infographics/2026/05_13 Healthcare Round V (Tau Ming, SGH).jpg", tags: ["Healthcare"] },
-      { title: "05/13 Healthcare Round V (Theo, Unicorn Labs)", img: "assets/img/infographics/2026/05_13 Healthcare Round V (Theo, Unicorn Labs).jpg", tags: ["Healthcare"] },
-      { title: "05/06 AI x Trustworthiness (CloudsineAI Matthias)", img: "assets/img/infographics/2026/05_06 AI x Trustworthiness (CloudsineAI Matthias).png", tags: ["Trustworthy AI", "Security"] },
-      { title: "05/06 AI x Trustworthiness (NUS AI Institute Dr Eric)", img: "assets/img/infographics/2026/05_06 AI x Trustworthiness (NUS AI Institute Dr Eric).png", tags: ["Trustworthy AI", "Alignment"] },
-      { title: "04/22 AI x Assurance (Ailantis Xin Xin)", img: "assets/img/infographics/2026/04_22 AI x Assurance (Ailantis Xin Xin).png", tags: ["Evals", "Security"] },
-      { title: "04/22 AI x Assurance (SUTD Marie)", img: "assets/img/infographics/2026/04_22 AI x Assurance (SUTD Marie).png", tags: ["Evals", "Privacy"] },
-      { title: "04/15 AI x Sustainability (Guild Asia Ibnur Rashad)", img: "assets/img/infographics/2026/04_15 AI x Sustainability (Guild Asia Ibnur Rashad).jpg", tags: ["Sustainability", "AI for Good"] },
-      { title: "04/15 AI x Sustainability (Singapore-ETH Centre Matias)", img: "assets/img/infographics/2026/04_15 AI x Sustainability (Singapore-ETH Centre Matias).jpg", tags: ["Sustainability", "Climate AI"] },
-      { title: "04/15 AI x Sustainability (Zuno Carbon Khairul Nazran)", img: "assets/img/infographics/2026/04_15 AI x Sustainability (Zuno Carbon Khairul Nazran).jpg", tags: ["Sustainability", "Carbon Accounting"] },
-      { title: "04/01 AI X Reinforcement Learning (Parasma Sean)", img: "assets/img/infographics/2026/04_01 AI X Reinforcement Learning (Parasma Sean).png", tags: ["Reinforcement Learning", "Neuroscience"] },
-      { title: "04/01 AI x Reinforcement Learning (Sonzai Labs Nasrudin)", img: "assets/img/infographics/2026/04_01 AI x Reinforcement Learning (Sonzai Labs Nasrudin).png", tags: ["Reinforcement Learning", "Agentic AI"] },
-      { title: "03/25 AI x BioPharma (Calico Life ZhengHao)", img: "assets/img/infographics/2026/03_25 AI x BioPharma (Calico Life ZhengHao)_.jpg", tags: ["BioPharma", "Generative AI"] },
-      { title: "03/18 AI x Information (SkillsFuture Merson)", img: "assets/img/infographics/2026/03_18 AI x Information (SkillsFuture Merson).png", tags: ["NLP", "Workforce"] },
-      { title: "03/04 AI x Healthcare Round IV (ASTAR Zhou Yang)", img: "assets/img/infographics/2026/03_04 AI x Healthcare Round IV (ASTAR Zhou Yang).png", tags: ["Healthcare", "NLP"] },
-      { title: "03/04 AI x Healthcare Round IV (Navo Health Joshua)", img: "assets/img/infographics/2026/03_04 AI x Healthcare Round IV (Navo Health Joshua).png", tags: ["Healthcare", "LLM Ops"] },
-      { title: "03/04 AI x Healthcare Round IV (NHGP Dr Fong)", img: "assets/img/infographics/2026/03_04 AI x Healthcare Round IV (NHGP Dr Fong).png", tags: ["Healthcare", "AI for Good"] },
-      { title: "01/14 AI x Evals Round III (OpenAI Gabriel)", img: "assets/img/infographics/2026/01_14 AI x Evals Round III (OpenAI Gabriel).png", tags: ["Evals", "RAG", "LLM Ops"] },
-      { title: "01/14 AI x Evals Round III (Visa Aritejh)", img: "assets/img/infographics/2026/01_14 AI x Evals Round III (Visa Aritejh).png", tags: ["Evals", "RAG"] },
-
-      { title: "10/22 Digital Twins (Aarthi)", img: "assets/img/infographics/2025/10_22_ Digital Twins (Aarthi).png", tags: ["Digital Twins", "Sustainability"] },
-      { title: "10/22 Digital Twins (Dr Wen)", img: "assets/img/infographics/2025/10_22_ Digital Twins (Dr Wen).png", tags: ["Digital Twins", "Sustainability"] },
-      { title: "10/22 Digital Twins (Marcel)", img: "assets/img/infographics/2025/10_22_ Digital Twins (Marcel).png", tags: ["Digital Twins", "Sustainability"] },
-      { title: "10/29 AI x Quantum (Dr. Thomas)", img: "assets/img/infographics/2025/10_29_ AI x Quantum (Dr. Thomas).png", tags: ["Quantum Computing"] },
-      { title: "10/15 LLMs & Hallucinations (GovTech AIP Ale)", img: "assets/img/infographics/2025/10_15_ LLMs & Hallucinations (GovTech AIP Ale).png", tags: ["NLP", "LLM Ops"] },
-      { title: "11/12 AI Agents III (Agora)", img: "assets/img/infographics/2025/11_12_ AI Agents III (Agora).png", tags: ["Voice AI", "Agentic AI"] },
-      { title: "07/16 AI Testing (AIVF)", img: "assets/img/infographics/2025/07_16_ AI Testing (AIVF).png", tags: ["Evals", "Security"] },
-      { title: "07/16 AI Testing (GovTech RAI Gabriel)", img: "assets/img/infographics/2025/07_16_ AI Testing (GovTech RAI Gabriel).png", tags: ["Evals", "Security", "NLP"] },
-      { title: "07/23 AI x Gaming (ego)", img: "assets/img/infographics/2025/07_23_ AI x Gaming (ego).png", tags: ["Gaming", "Agentic AI"] },
-      { title: "10/08 Recruitment & Recommenders (SUTD Sun Zhu)", img: "assets/img/infographics/2025/10_08_ Recruitment & Recommenders (SUTD Sun Zhu).png", tags: ["Recommender Systems", "Generative AI"] },
-      { title: "11/19 Embodied AI II (NTU Jianfei)", img: "assets/img/infographics/2025/11_19_ Embodied AI II (NTU Jianfei).png", tags: ["Embodied AI", "Robotics"] },
-      { title: "09/24 LLMs in Practice II (OCBC)", img: "assets/img/infographics/2025/09_24_ LLMs in Practice II (OCBC).png", tags: ["LLM Ops", "Finance"] },
-      { title: "11/05 Synthetic Data & Evals (CareerKaki)", img: "assets/img/infographics/2025/11_05_ Synthetic Data & Evals (CareerKaki).png", tags: ["Evals", "Synthetic Data"] },
-      { title: "11/05 Synthetic Data & Evals (GovTech Anshu)", img: "assets/img/infographics/2025/11_05_ Synthetic Data & Evals (GovTech Anshu).png", tags: ["Synthetic Data", "Privacy"] },
-      { title: "11/05 Synthetic Data & Evals (Aqumen)", img: "assets/img/infographics/2025/11_05_ Synthetic Data & Evals (Aqumen).png", tags: ["Synthetic Data", "Evals"] },
-      { title: "11/26 LLM Safety (IMDA Seok Min)", img: "assets/img/infographics/2025/11_26_ LLM Safety (IMDA Seok Min).png", tags: ["Security", "Deepfakes"] },
-      { title: "07/09 Optimization (FlintX)", img: "assets/img/infographics/2025/07_09_ Optimization (FlintX)_.jpg", tags: ["Privacy", "Infrastructure"] },
-      { title: "08/20 Agents & Inference (Groq Andrew)", img: "assets/img/infographics/2025/08_20_ Agents & Inference (Groq Andrew).jpg", tags: ["Infrastructure", "Agentic AI"] },
-      { title: "08/27 Agents & Guardrails (GovTech RAI Shaun)", img: "assets/img/infographics/2025/08_27_ Agents & Guardrails (GovTech RAI Shaun).jpg", tags: ["Agentic AI", "Security"] },
-      { title: "08/20 Agents & Inference (GovTech AIP Wilson)", img: "assets/img/infographics/2025/08_20_ Agents & Inference (GovTech AIP Wilson).jpg", tags: ["Agentic AI", "Workforce"] },
-      { title: "08/13 Secure AI (GovTech RAI)", img: "assets/img/infographics/2025/08_13_ Secure AI (GovTech RAI).jpg", tags: ["Security", "NLP"] },
-      { title: "07/09 Optimization (AI Capitol)", img: "assets/img/infographics/2025/07_09_ Optimization (AI Capitol).jpg", tags: ["Marketing", "NLP"] },
-      { title: "10/08 Recruitment & Recommenders (GovTech RAI Shaun)", img: "assets/img/infographics/2025/10_08_ Recruitment & Recommenders (GovTech RAI Shaun).png", tags: ["Recommender Systems", "Fairness & Bias"] },
-      { title: "07/02 Multimodal VI (DocuWare)", img: "assets/img/infographics/2025/07_02_ Multimodal VI (DocuWare).png", tags: ["Multimodal AI", "Computer Vision"] },
-      { title: "11/19 Embodied AI II (KLASS)", img: "assets/img/infographics/2025/11_19_ Embodied AI II (KLASS).png", tags: ["Robotics", "Embodied AI"] },
-      { title: "11/12 AI Agents III (CSIT)", img: "assets/img/infographics/2025/11_12_ AI Agents III (CSIT).png", tags: ["Agentic AI", "RAG"] },
-      { title: "09/28 LLMs in Practice II (NUS Reza)", img: "assets/img/infographics/2025/09_28_ LLMs in Practice II (NUS Reza).png", tags: ["NLP"] },
-      { title: "11/12 AI Agents III (Akool)", img: "assets/img/infographics/2025/11_12_ AI Agents III (Akool).png", tags: ["Voice AI", "Generative AI"] },
-      { title: "11/19 Embodied AI II (GovTech Jiayi)", img: "assets/img/infographics/2025/11_19_ Embodied AI II (GovTech Jiayi).png", tags: ["Robotics", "Embodied AI"] },
-      { title: "10/15 LLMs & Hallucinations (NUS Ziwei)", img: "assets/img/infographics/2025/10_15_ LLMs & Hallucinations (NUS Ziwei).png", tags: ["Hallucinations", "Alignment"] },
-      { title: "06/11 LLM Robustness (GovTech RAI Pradyu)", img: "assets/img/infographics/2025/06_11_ LLM Robustness (GovTech RAI Pradyu).png", tags: ["Hallucinations", "Evals"] },
-      { title: "06/11 LLM Robustness (NUS Brian)", img: "assets/img/infographics/2025/06_11_ LLM Robustness (NUS Brian).png", tags: ["Security", "Alignment"] },
-      { title: "08/06 Evals (Truthful AI)", img: "assets/img/infographics/2025/08_06_ Evals (Truthful AI).jpg", tags: ["Alignment", "Evals"] },
-      { title: "05/07 Multimodal AI V (Wenti Labs)", img: "assets/img/infographics/2025/05_07_ Multimodal AI V (Wenti Labs).png", tags: ["Multimodal AI", "Agentic AI"] },
-      { title: "08/06 Evals (Hui Chien)", img: "assets/img/infographics/2025/08_06_ Evals (Hui Chien).jpg", tags: ["Alignment"] },
-      { title: "08/06 Evals (CMU - Digital Vaccines)", img: "assets/img/infographics/2025/08_06_ Evals (CMU - Digital Vaccines)_.jpg", tags: ["Healthcare", "Education"] },
-      { title: "08/06 Evals (CMU - Dynamic Benchmarks)", img: "assets/img/infographics/2025/08_06_ Evals (CMU - Dynamic Benchmarks)_.jpg", tags: ["Evals", "Security"] },
-      { title: "05/21 Embodied AI (Menlo)", img: "assets/img/infographics/2025/05_21_ Embodied AI (Menlo).jpg", tags: ["Robotics", "Embodied AI"] },
-      { title: "05/14 AI Agents & Imposters (Meetstream)", img: "assets/img/infographics/2025/05_14_ AI Agents & Imposters (Meetstream).jpg", tags: ["Voice AI", "Agentic AI"] },
-      { title: "09/10 AI x Robotics (KLASS)", img: "assets/img/infographics/2025/09_10_ AI x Robotics (KLASS).png", tags: ["Robotics", "Computer Vision"] },
-      { title: "09/10 AI x Robotics (Menlo)", img: "assets/img/infographics/2025/09_10_ AI x Robotics (Menlo).png", tags: ["Robotics", "Embodied AI"] },
-      { title: "09/03 Infra (Runsun & Rafay)", img: "assets/img/infographics/2025/09_03_ Infra (Runsun & Rafay).jpg", tags: ["Infrastructure"] },
-      { title: "07/02 Multimodal AI VI (AISG)", img: "assets/img/infographics/2025/07_02_ Multimodal AI VI (AISG).png", tags: ["Reinforcement Learning", "Multimodal AI"] },
-      { title: "09/03 Infra (ASTAR Luo Tao)", img: "assets/img/infographics/2025/09_03_ Infra (ASTAR Luo Tao).jpg", tags: ["Infrastructure", "Sustainability", "Quantum Computing"] },
-      { title: "07/23 AI x Gaming (Sonzai Labs)", img: "assets/img/infographics/2025/07_23_ AI x Gaming (Sonzai Labs).png", tags: ["Gaming", "Generative AI"] },
-      { title: "10/24 Responsible AI (Dr. Shlomi)", img: "assets/img/infographics/2025/10_24_ Responsible AI (Dr. Shlomi).png", tags: ["Alignment", "Fairness & Bias"] },
-      { title: "09/17 Healthcare III (Yan Chun)", img: "assets/img/infographics/2025/09_17_ Healthcare III (Yan Chun).png", tags: ["Healthcare", "Computer Vision"] },
-      { title: "09/17 Healthcare III (Dr. Alvin NTU)", img: "assets/img/infographics/2025/09_17_ Healthcare III (Dr. Alvin NTU).jpg", tags: ["Healthcare", "BioPharma"] },
-      { title: "11/26 LLM Safety (GovTech RAI)", img: "assets/img/infographics/2025/11_26_ LLM Safety (GovTech RAI).png", tags: ["Evals", "Security"] },
-      { title: "10/01 VLM (GovTech Suresh)", img: "assets/img/infographics/2025/10_01_ VLM (GovTech Suresh).png", tags: ["Computer Vision", "Workforce"] },
-      { title: "10/01 VLMs (Opsis)", img: "assets/img/infographics/2025/10_01_ VLMs (Opsis).png", tags: ["Computer Vision", "Healthcare"] },
-      { title: "06/25 Manus AI", img: "assets/img/infographics/2025/06_25_ Manus AI.png", tags: ["Agentic AI", "Generative AI"] },
-      { title: "11/05 Synthetic Data & Evals (AIVF)", img: "assets/img/infographics/2025/11_05_ Synthetic Data & Evals (AIVF).png", tags: ["Synthetic Data", "Security"] },
-      { title: "09/09 AI x Education II (Ruth)", img: "assets/img/infographics/2025/09_09_ AI x Education II (Ruth).jpg", tags: ["Education", "NLP"] },
-      { title: "05/28 Societal (Microsoft Asia)", img: "assets/img/infographics/2025/05_28_ Societal (Microsoft Asia).png", tags: ["Alignment", "Culture"] },
-      { title: "08/20 Agents & Inference (AnyGen)", img: "assets/img/infographics/2025/08_20_ Agents & Inference (AnyGen).jpg", tags: ["Agentic AI", "Workforce"] },
-      { title: "08/20 Agents & Inference (OCBC)", img: "assets/img/infographics/2025/08_20_ Agents & Inference (OCBC).jpg", tags: ["Agentic AI", "Finance"] },
-      { title: "09/19 Context Engineering (Gang Rui)", img: "assets/img/infographics/2025/09_19_ Context Engineering (Gang Rui).png", tags: ["Context Engineering", "Agentic AI"] },
-      { title: "08/27 Agents & Guardrails (Temus)", img: "assets/img/infographics/2025/08_27_ Agents & Guardrails (Temus).jpg", tags: ["Agentic AI", "Infrastructure"] },
-      { title: "06/04 AI x Culture (Kevin)", img: "assets/img/infographics/2025/06_04_ AI x Culture (Kevin).png", tags: ["Culture", "Generative AI"] },
-      { title: "05/14 AI Agents & Imposters (Stealth)", img: "assets/img/infographics/2025/05_14_ AI Agents & Imposters (Stealth).png", tags: ["Deepfakes", "Security"] },
-      { title: "05/21 Embodied (dConstruct)", img: "assets/img/infographics/2025/05_21_ Embodied (dConstruct).png", tags: ["Robotics", "Computer Vision"] },
-      { title: "06/04 AI x Culture (Amira)", img: "assets/img/infographics/2025/06_04_ AI x Culture (Amira).png", tags: ["Culture", "Generative AI"] },
-      { title: "09/03 Infra (Semianalysis)", img: "assets/img/infographics/2025/09_03_ Infra (Semianalysis).jpg", tags: ["Infrastructure"] },
-      { title: "09/09 AI x Education II (Anieyrudh)", img: "assets/img/infographics/2025/09_09_ AI x Education II (Anieyrudh).jpg", tags: ["Education", "Generative AI"] },
-      { title: "09/09 AI x Education II (Han Xian)", img: "assets/img/infographics/2025/09_09_ AI x Education II (Han Xian).jpg", tags: ["Education", "NLP"] },
-      { title: "09/09 AI x Education II (Shiva)", img: "assets/img/infographics/2025/09_09_ AI x Education II (Shiva).png", tags: ["Education"] },
-      { title: "10/08 Recruitment & Recommenders (Fuku AI)", img: "assets/img/infographics/2025/10_08_ Recruitment & Recommenders (Fuku AI).png", tags: ["Recommender Systems", "Workforce"] }
-    ];
-
-    document.addEventListener("DOMContentLoaded", () => {
-      const grid = document.getElementById('infographics-grid');
-      const gridWrapper = document.getElementById('grid-wrapper');
-      const gridBlur = document.getElementById('grid-blur-overlay');
-      const viewMoreWrapper = document.getElementById('view-more-wrapper');
-      const viewMoreBtn = document.getElementById('view-more-btn');
-
-      const noResultsMsg = document.getElementById('no-results-msg');
-      const resultsCount = document.getElementById('results-count');
-      const filterToggleBtn = document.getElementById('filter-toggle-btn');
-      const filterCount = document.getElementById('filter-count');
-      const filterPanel = document.getElementById('filter-panel');
-      const tagChipRow = document.getElementById('tag-chip-row');
-      const filterClearBtn = document.getElementById('filter-clear-btn');
-      const searchInput = document.getElementById('resource-search-input');
-
-      const lightboxOverlay = document.getElementById('lightbox-overlay');
-      const lightboxImage = document.getElementById('lightbox-image');
-      const lightboxCaption = document.getElementById('lightbox-caption');
-      const lightboxClose = document.getElementById('lightbox-close');
-      const lightboxPrev = document.getElementById('lightbox-prev');
-      const lightboxNext = document.getElementById('lightbox-next');
-
-      let activeTags = new Set();
-      let visibleItems = [...INFOGRAPHICS];
-      let currentLightboxIndex = 0;
-      let isExpanded = false;
-
-      // Build tag chips
-      const allTags = [...new Set(INFOGRAPHICS.flatMap(item => item.tags))].sort();
-      allTags.forEach(tag => {
-        const chip = document.createElement('button');
-        chip.type = 'button';
-        chip.className = 'filter-chip';
-        chip.dataset.tag = tag;
-        chip.textContent = tag;
-        chip.addEventListener('click', () => {
-          chip.classList.toggle('active');
-          activeTags.has(tag) ? activeTags.delete(tag) : activeTags.add(tag);
-          renderGrid();
-          updateFilterCount();
-        });
-        tagChipRow.appendChild(chip);
-      });
-
-      function updateFilterCount() {
-        const total = activeTags.size;
-        filterCount.textContent = total;
-        filterToggleBtn.classList.toggle('has-active', total > 0);
-      }
-
-      function buildCard(item, index) {
-        const card = document.createElement('div');
-        card.className = 'infographic-card';
-        card.dataset.index = index;
-
-        const media = document.createElement('div');
-        media.className = 'infographic-card-media';
-
-        const img = document.createElement('img');
-        img.src = item.img;
-        img.alt = item.title;
-        img.loading = 'lazy';
-        media.appendChild(img);
-
-        const body = document.createElement('div');
-        body.className = 'infographic-card-body';
-
-        const title = document.createElement('span');
-        title.className = 'infographic-title';
-        title.textContent = item.title;
-
-        const tagsWrap = document.createElement('div');
-        tagsWrap.className = 'infographic-tags';
-        item.tags.forEach(tag => {
-          const pill = document.createElement('span');
-          pill.className = 'tag-pill';
-          pill.textContent = tag;
-          tagsWrap.appendChild(pill);
-        });
-
-        body.appendChild(title);
-        body.appendChild(tagsWrap);
-        card.appendChild(media);
-        card.appendChild(body);
-
-        card.addEventListener('click', () => openLightbox(index));
-
-        return card;
-      }
-
-      function renderGrid() {
-        const searchTerm = (searchInput.value || '').trim().toLowerCase();
-
-        grid.innerHTML = '';
-        visibleItems = INFOGRAPHICS.filter(item => {
-          const matchesTags = activeTags.size === 0 || item.tags.some(t => activeTags.has(t));
-          const searchableText = [item.title, ...(item.tags || [])]
-            .join(' ')
-            .toLowerCase();
-          const matchesSearch = !searchTerm || searchableText.includes(searchTerm);
-
-          return matchesTags && matchesSearch;
-        });
-
-        visibleItems.forEach((item) => {
-          const realIndex = INFOGRAPHICS.indexOf(item);
-          grid.appendChild(buildCard(item, realIndex));
-        });
-
-        noResultsMsg.classList.toggle('is-visible', visibleItems.length === 0);
-        resultsCount.textContent = visibleItems.length + (visibleItems.length === 1 ? ' infographic' : ' infographics');
-
-        // Check layout to toggle the view more button and blur appropriately
-        isExpanded = false;
-        viewMoreBtn.classList.remove('is-active');
-        viewMoreBtn.innerHTML = 'VIEW MORE <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>';
-
-        if (visibleItems.length <= 6) {
-          viewMoreWrapper.style.display = 'none';
-          gridBlur.style.display = 'none';
-          gridWrapper.style.maxHeight = 'none';
-        } else {
-          viewMoreWrapper.style.display = 'block';
-          gridBlur.style.display = 'block';
-          gridBlur.style.opacity = '1';
-          gridWrapper.style.maxHeight = '850px';
-        }
-      }
-
-      // View More Button Toggle Logic using JS scrollHeight for smooth natural reveal
-      const iconSvg = `<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>`;
-
-      viewMoreBtn.addEventListener('click', () => {
-        isExpanded = !isExpanded;
-        if (isExpanded) {
-          // Set to actual total pixel height to trigger smooth CSS transition
-          gridWrapper.style.maxHeight = gridWrapper.scrollHeight + "px";
-          viewMoreBtn.classList.add('is-active');
-          viewMoreBtn.innerHTML = `COLLAPSE ${iconSvg}`;
-          gridBlur.style.opacity = '0';
-
-          // Once transition finishes, switch to 'none' so window resizing works properly
-          setTimeout(() => {
-            if (isExpanded) gridWrapper.style.maxHeight = 'none';
-          }, 800);
-
-        } else {
-          // Need to lock the height to exact pixels before transitioning back down
-          gridWrapper.style.maxHeight = gridWrapper.scrollHeight + "px";
-          void gridWrapper.offsetHeight; // force browser reflow
-
-          gridWrapper.style.maxHeight = '850px';
-          viewMoreBtn.classList.remove('is-active');
-          viewMoreBtn.innerHTML = `VIEW MORE ${iconSvg}`;
-          gridBlur.style.opacity = '1';
-
-          document.querySelector('.infographics-toolbar').scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-      });
-
-      // Filter panel toggle
-      filterToggleBtn.addEventListener('click', () => {
-        filterPanel.classList.toggle('is-open');
-      });
-
-      filterClearBtn.addEventListener('click', () => {
-        activeTags.clear();
-        tagChipRow.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
-        updateFilterCount();
-        renderGrid();
-      });
-
-      searchInput.addEventListener('input', () => {
-        renderGrid();
-      });
-
-      // Lightbox logic
-      function openLightbox(index) {
-        currentLightboxIndex = index;
-        showLightboxItem();
-        lightboxOverlay.classList.add('is-open');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function showLightboxItem() {
-        const item = INFOGRAPHICS[currentLightboxIndex];
-        lightboxImage.src = item.img;
-        lightboxImage.alt = item.title;
-        lightboxCaption.textContent = item.title;
-      }
-
-      function closeLightbox() {
-        lightboxOverlay.classList.remove('is-open');
-        document.body.style.overflow = '';
-      }
-
-      function showNext(step) {
-        // Navigate within the currently visible/filtered set if possible
-        const pool = visibleItems.length > 0 ? visibleItems : INFOGRAPHICS;
-        const currentItem = INFOGRAPHICS[currentLightboxIndex];
-        let poolIndex = pool.indexOf(currentItem);
-        if (poolIndex === -1) poolIndex = 0;
-        poolIndex = (poolIndex + step + pool.length) % pool.length;
-        currentLightboxIndex = INFOGRAPHICS.indexOf(pool[poolIndex]);
-        showLightboxItem();
-      }
-
-      lightboxClose.addEventListener('click', closeLightbox);
-      lightboxOverlay.addEventListener('click', (e) => {
-        if (e.target === lightboxOverlay) closeLightbox();
-      });
-      lightboxPrev.addEventListener('click', () => showNext(-1));
-      lightboxNext.addEventListener('click', () => showNext(1));
-
-      document.addEventListener('keydown', (e) => {
-        if (!lightboxOverlay.classList.contains('is-open')) return;
-        if (e.key === 'Escape') closeLightbox();
-        if (e.key === 'ArrowLeft') showNext(-1);
-        if (e.key === 'ArrowRight') showNext(1);
-      });
-
-      // Initial render
-      renderGrid();
-    });
-  </script>
-
 </body>
 </html>
