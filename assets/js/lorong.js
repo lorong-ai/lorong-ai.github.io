@@ -812,3 +812,53 @@
     if (data.type === "luma:purchase") gtag("event", "luma_registration", { page_path: location.pathname });
   });
 })();
+
+/* ===== Registration and form tracking (v41) =====
+   Works with the v15 block above, which tags links to Luma and the form with utm_source=lorong.ai
+   (plus page and button details) and sends cta_click / nav_click.
+   This block adds two clean event names that can be marked as key events in Google Analytics:
+     luma_link_click     any click on a link to Luma (calendar or an event)
+     get_involved_click  any click on a link to the Get involved form
+   It also tags Luma links that appear later (cards drawn by script) with utm_source=lorong.ai.
+   FORM_URL: leave empty to keep the links as they are. To send website visitors to a
+   website-tagged form link (for example a FormSG pre-filled "Source" field), paste that link here. */
+(function () {
+  var FORM_URL = "";
+  function parse(h) { try { return new URL(h, location.href); } catch (e) { return null; } }
+  function isLuma(u) { return /(^|\.)(luma\.com|lu\.ma)$/i.test(u.hostname) && !/^\/embed\//.test(u.pathname); }
+  function isForm(u) { return (/(^|\.)go\.gov\.sg$/i.test(u.hostname) && /lai-interestform/i.test(u.pathname)) || /(^|\.)form\.gov\.sg$/i.test(u.hostname) || (FORM_URL && u.href.split("?")[0] === FORM_URL.split("?")[0]); }
+  function prep(a) {
+    if (a.dataset.laiTracked) return;
+    var u = parse(a.getAttribute("href")); if (!u) return;
+    if (isLuma(u)) {
+      if (!u.searchParams.has("utm_source")) { u.searchParams.set("utm_source", "lorong.ai"); u.searchParams.set("utm_medium", "website"); a.href = u.toString(); }
+      a.dataset.laiTracked = "luma";
+    } else if (isForm(u)) {
+      if (FORM_URL) a.href = FORM_URL;
+      a.dataset.laiTracked = "form";
+    }
+  }
+  function prepAll(root) { (root || document).querySelectorAll("a[href]").forEach(prep); }
+  prepAll();
+  if ("MutationObserver" in window) {
+    new MutationObserver(function (ms) { ms.forEach(function (m) { m.addedNodes.forEach(function (n) { if (n.nodeType === 1) { if (n.matches && n.matches("a[href]")) prep(n); prepAll(n); } }); }); })
+      .observe(document.body, { childList: true, subtree: true });
+  }
+  function where(a) {
+    if (a.closest("header, .site-header")) return "header";
+    if (a.closest("footer, .site-footer")) return "footer";
+    var s = a.closest("section[id]"); return s ? s.id : "page";
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]"); if (!a || typeof gtag !== "function") return;
+    prep(a);
+    var kind = a.dataset.laiTracked; if (!kind) return;
+    gtag("event", kind === "luma" ? "luma_link_click" : "get_involved_click", {
+      link_url: a.href.split("?")[0],
+      link_text: (a.innerText || a.getAttribute("aria-label") || "").replace(/\s+/g, " ").trim().slice(0, 80),
+      link_location: where(a),
+      page_path: location.pathname,
+      transport_type: "beacon"
+    });
+  }, true);
+})();

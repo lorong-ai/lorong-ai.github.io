@@ -9,6 +9,25 @@ window.LAI = window.LAI || {};
 /* Lorong AI Paper Club sessions and the papers discussed (from lu.ma/lorong-ai). upcoming:true = not yet held. */
 LAI.papers = [
  {
+  "iso": "2026-12-01",
+  "from": "discussion",
+  "tags": [
+   "World Models",
+   "Computer Vision",
+   "Multimodal AI"
+  ],
+  "date": "1 Dec 2026",
+  "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
+  "authors": "Randall Balestriero and Yann LeCun",
+  "url": "https://arxiv.org/abs/2610.39302",
+  "takeaways": [
+   "The group unpacked how JEPA learns by predicting the hidden parts of an image as representations rather than pixels, and why the paper argues this leads models trained on different kinds of data towards the same picture of the world.",
+   "The sharpest debate was over the headline result: a small vision model matching far larger language models on alignment. Some called the comparison unfair, while others pointed out that evaluation metrics tend to favour the kind of model they were built for.",
+   "Participants also flagged the limits. JEPA assumes data spread evenly in every direction, which rarely holds in practice, and a counter-paper by Xin Li, not yet peer reviewed, argues that only one of the paper's three theorems stands."
+  ],
+  "led": "Sharvesh Subhash"
+ },
+ {
   "iso": "2026-10-27",
   "from": "discussion",
   "tags": ["Reasoning", "Reinforcement Learning", "Evals"],
@@ -672,6 +691,59 @@ LAI.series = [
 ];
 /* Newest first. Add new recaps to the top. */
 LAI.infographics = [
+ {
+  "title": "12/02 When Not to Use AI (Jojo Boquiren, Independent App Developer)",
+  "img": "assets/img/infographics/2026/12_02 When Not to Use AI (Jojo Boquiren, Independent App Developer).jpg",
+  "tags": [
+   "Software Engineering",
+   "Infrastructure"
+  ],
+  "date": "2026-12-02",
+  "thumb": "assets/img/infographics/thumbs/12-02-when-not-to-use-ai-jojo-boquiren-2026.webp"
+ },
+ {
+  "title": "12/09 Local & Production-Scale LLM Inference (Dan Weil, AI Leader)",
+  "img": "assets/img/infographics/2026/12_09 Local & Production-Scale LLM Inference (Dan Weil, AI Leader).jpg",
+  "tags": [
+   "LLM Ops",
+   "Infrastructure",
+   "Edge AI"
+  ],
+  "date": "2026-12-09",
+  "thumb": "assets/img/infographics/thumbs/12-09-local-production-scale-llm-inference-dan-weil-2026.webp"
+ },
+ {
+  "title": "11/04 Recommenders & Sandboxes (Oleg Shelajev, Docker)",
+  "img": "assets/img/infographics/2026/11_04 Recommenders & Sandboxes (Oleg Shelajev, Docker).png",
+  "tags": [
+   "Agentic AI",
+   "Security"
+  ],
+  "date": "2026-11-04",
+  "thumb": "assets/img/infographics/thumbs/11-04-recommenders-sandboxes-oleg-shelajev-docker-2026.webp"
+ },
+ {
+  "title": "11/11 Jailbreaks & Kill Switches (Aksel Yap, Salesforce)",
+  "img": "assets/img/infographics/2026/11_11 Jailbreaks & Kill Switches (Aksel Yap, Salesforce).png",
+  "tags": [
+   "Agentic AI",
+   "AI Safety",
+   "LLM Ops"
+  ],
+  "date": "2026-11-11",
+  "thumb": "assets/img/infographics/thumbs/11-11-jailbreaks-kill-switches-aksel-yap-salesforce-2026.webp"
+ },
+ {
+  "title": "11/11 Jailbreaks & Kill Switches (Watson Chua, GovTech)",
+  "img": "assets/img/infographics/2026/11_11 Jailbreaks & Kill Switches (Watson Chua, GovTech).jpg",
+  "tags": [
+   "Security",
+   "Evals",
+   "Agentic AI"
+  ],
+  "date": "2026-11-11",
+  "thumb": "assets/img/infographics/thumbs/11-11-jailbreaks-kill-switches-watson-chua-govtech-2026.webp"
+ },
  {
   "title": "10/21 Cybersecurity (Preet, Enginelitix.ai)",
   "img": "assets/img/infographics/2026/10_21 Cybersecurity (Preet, Enginelitix.ai).png",
